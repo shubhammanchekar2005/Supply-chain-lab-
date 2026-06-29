@@ -1,5 +1,9 @@
 Project Name :- Supply Chain Optimization Lab
 
+Candidate Name: Shubham Mangesh Manchekar
+
+Intern ID: CITS5008
+
 Description: A logistics simulation and routing engine designed to optimize fleet tracking, warehouse distribution, and shipment delivery paths.
 
 Tech: Python (FastAPI/Flask), Pandas/JSON, Geopy / Optimization Algorithms, HTML5.
